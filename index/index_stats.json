@@ -1,0 +1,14 @@
+{
+  "total_items": 2000,
+  "clip_model": "clip-ViT-B-32",
+  "embedding_dim": 512,
+  "vector_index": "faiss.IndexFlatIP",
+  "bm25_k1": 1.5,
+  "bm25_b": 0.75,
+  "rrf_k": 60,
+  "hybrid_weights": {
+    "bm25": 0.4,
+    "clip": 0.6
+  },
+  "random_seed": 42
+}
