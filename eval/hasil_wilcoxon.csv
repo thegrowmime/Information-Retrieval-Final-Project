@@ -1,0 +1,10 @@
+perbandingan,metrik,wilcoxon_W,p_value,keterangan
+clip_vs_bm25,P@10,67.0,0.088752,tidak signifikan
+clip_vs_bm25,MAP,84.0,0.060427,tidak signifikan
+clip_vs_bm25,nDCG@10,86.0,0.069102,tidak signifikan
+hybrid_vs_bm25,P@10,17.0,0.0006,signifikan (p<0.05)
+hybrid_vs_bm25,MAP,13.0,1e-05,signifikan (p<0.05)
+hybrid_vs_bm25,nDCG@10,22.0,0.000418,signifikan (p<0.05)
+hybrid_vs_clip,P@10,13.5,0.000569,signifikan (p<0.05)
+hybrid_vs_clip,MAP,4.0,4.6e-05,signifikan (p<0.05)
+hybrid_vs_clip,nDCG@10,25.0,0.000588,signifikan (p<0.05)

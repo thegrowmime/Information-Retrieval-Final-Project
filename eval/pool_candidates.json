@@ -1,0 +1,2444 @@
+[
+  {
+    "qid": "q01",
+    "category": "nama_burung",
+    "query": "burung pelatuk",
+    "criteria": "Burung jenis woodpecker / pelatuk",
+    "candidates": [
+      {
+        "id": "cub_0052",
+        "path": "dataset/images/190.Red_cockaded_Woodpecker/cub_0052.jpg",
+        "caption": "a woodpeart climbing on a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0072",
+        "path": "dataset/images/168.Kentucky_Warbler/cub_0072.jpg",
+        "caption": "a bird is sitting on a bird bath",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0121",
+        "path": "dataset/images/187.American_Three_toed_Woodpecker/cub_0121.jpg",
+        "caption": "a bird is sitting on a tree branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0954",
+        "path": "dataset/images/189.Red_bellied_Woodpecker/cub_0954.jpg",
+        "caption": "a bird is eating from a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1852",
+        "path": "dataset/images/192.Downy_Woodpecker/cub_1852.jpg",
+        "caption": "a bird is sitting on a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0174",
+        "path": "dataset/images/035.Purple_Finch/cub_0174.jpg",
+        "caption": "a bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0048",
+        "path": "dataset/images/190.Red_cockaded_Woodpecker/cub_0048.jpg",
+        "caption": "a bird is perched on a tree trunk",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0111",
+        "path": "dataset/images/175.Pine_Warbler/cub_0111.jpg",
+        "caption": "a bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0763",
+        "path": "dataset/images/190.Red_cockaded_Woodpecker/cub_0763.jpg",
+        "caption": "a bird is perched on a tree",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1467",
+        "path": "dataset/images/187.American_Three_toed_Woodpecker/cub_1467.jpg",
+        "caption": "a bird is perched on a tree",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q02",
+    "category": "nama_burung",
+    "query": "burung kolibri",
+    "criteria": "Burung jenis hummingbird / kolibri berukuran kecil",
+    "candidates": [
+      {
+        "id": "cub_1368",
+        "path": "dataset/images/067.Anna_Hummingbird/cub_1368.jpg",
+        "caption": "a hummingbird perched on a branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1127",
+        "path": "dataset/images/067.Anna_Hummingbird/cub_1127.jpg",
+        "caption": "a hummingbird perched on a red bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0413",
+        "path": "dataset/images/068.Ruby_throated_Hummingbird/cub_0413.jpg",
+        "caption": "a hummingbird flying in the air with its wings spread",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1675",
+        "path": "dataset/images/067.Anna_Hummingbird/cub_1675.jpg",
+        "caption": "a hummingbird perched on a branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0046",
+        "path": "dataset/images/070.Green_Violetear/cub_0046.jpg",
+        "caption": "a hummingbird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1351",
+        "path": "dataset/images/069.Rufous_Hummingbird/cub_1351.jpg",
+        "caption": "a hummingbird flying in the air with its wings spread",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0358",
+        "path": "dataset/images/068.Ruby_throated_Hummingbird/cub_0358.jpg",
+        "caption": "a hummingbird flying over a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0167",
+        "path": "dataset/images/069.Rufous_Hummingbird/cub_0167.jpg",
+        "caption": "a hummingbird flying over a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0669",
+        "path": "dataset/images/068.Ruby_throated_Hummingbird/cub_0669.jpg",
+        "caption": "a hummingbird flying over a flower",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1739",
+        "path": "dataset/images/068.Ruby_throated_Hummingbird/cub_1739.jpg",
+        "caption": "a hummingbird flying in the dark sky",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q03",
+    "category": "nama_burung",
+    "query": "burung camar",
+    "criteria": "Burung jenis gull / camar",
+    "candidates": [
+      {
+        "id": "cub_0631",
+        "path": "dataset/images/061.Heermann_Gull/cub_0631.jpg",
+        "caption": "a bird standing on a rock near the water",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0072",
+        "path": "dataset/images/168.Kentucky_Warbler/cub_0072.jpg",
+        "caption": "a bird is sitting on a bird bath",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1852",
+        "path": "dataset/images/192.Downy_Woodpecker/cub_1852.jpg",
+        "caption": "a bird is sitting on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1290",
+        "path": "dataset/images/059.California_Gull/cub_1290.jpg",
+        "caption": "a bird standing on top of a rock",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0111",
+        "path": "dataset/images/175.Pine_Warbler/cub_0111.jpg",
+        "caption": "a bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1463",
+        "path": "dataset/images/065.Slaty_backed_Gull/cub_1463.jpg",
+        "caption": "a bird sitting on top of a rock near the water",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0060",
+        "path": "dataset/images/060.Glaucous_winged_Gull/cub_0060.jpg",
+        "caption": "a bird standing on the grass",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1856",
+        "path": "dataset/images/064.Ring_billed_Gull/cub_1856.jpg",
+        "caption": "a seagul on the pier",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0954",
+        "path": "dataset/images/189.Red_bellied_Woodpecker/cub_0954.jpg",
+        "caption": "a bird is eating from a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0174",
+        "path": "dataset/images/035.Purple_Finch/cub_0174.jpg",
+        "caption": "a bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0886",
+        "path": "dataset/images/066.Western_Gull/cub_0886.jpg",
+        "caption": "a bird sitting on top of a white fence",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1187",
+        "path": "dataset/images/064.Ring_billed_Gull/cub_1187.jpg",
+        "caption": "a bird standing on the ground next to a bird",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1829",
+        "path": "dataset/images/060.Glaucous_winged_Gull/cub_1829.jpg",
+        "caption": "a seagul on a rock",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q04",
+    "category": "nama_burung",
+    "query": "bebek",
+    "criteria": "Burung air jenis duck / mallard / merganser / gadwall",
+    "candidates": [
+      {
+        "id": "cub_0257",
+        "path": "dataset/images/087.Mallard/cub_0257.jpg",
+        "caption": "a duck is swimming in the water",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1356",
+        "path": "dataset/images/089.Hooded_Merganser/cub_1356.jpg",
+        "caption": "a duck swimming in the water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0751",
+        "path": "dataset/images/087.Mallard/cub_0751.jpg",
+        "caption": "a duck swimming in the water with its head in the air",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0380",
+        "path": "dataset/images/046.Gadwall/cub_0380.jpg",
+        "caption": "a duck swimming in the water",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1805",
+        "path": "dataset/images/087.Mallard/cub_1805.jpg",
+        "caption": "a duck walking across a dirt covered field",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0550",
+        "path": "dataset/images/089.Hooded_Merganser/cub_0550.jpg",
+        "caption": "a duck swimming in the water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0789",
+        "path": "dataset/images/087.Mallard/cub_0789.jpg",
+        "caption": "a duck walking down a path with its head down",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0583",
+        "path": "dataset/images/046.Gadwall/cub_0583.jpg",
+        "caption": "a duck is swimming in the water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0764",
+        "path": "dataset/images/087.Mallard/cub_0764.jpg",
+        "caption": "a duck standing on the ground",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0792",
+        "path": "dataset/images/023.Brandt_Cormorant/cub_0792.jpg",
+        "caption": "a bird with a long beak and a long neck",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1982",
+        "path": "dataset/images/087.Mallard/cub_1982.jpg",
+        "caption": "a duck swimming in the water with its reflection",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q05",
+    "category": "nama_burung",
+    "query": "burung gagak hitam",
+    "criteria": "Burung gagak (crow/raven) berwarna hitam",
+    "candidates": [
+      {
+        "id": "cub_1689",
+        "path": "dataset/images/026.Bronzed_Cowbird/cub_1689.jpg",
+        "caption": "a black bird is standing on a rock",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0651",
+        "path": "dataset/images/036.Northern_Flicker/cub_0651.jpg",
+        "caption": "a bird perched on top of a black and white bird",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1551",
+        "path": "dataset/images/027.Shiny_Cowbird/cub_1551.jpg",
+        "caption": "a black bird standing in the grass next to some flowers",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0104",
+        "path": "dataset/images/026.Bronzed_Cowbird/cub_0104.jpg",
+        "caption": "a black bird standing on the ground",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0882",
+        "path": "dataset/images/027.Shiny_Cowbird/cub_0882.jpg",
+        "caption": "a black bird sitting on top of a plant",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0234",
+        "path": "dataset/images/029.American_Crow/cub_0234.jpg",
+        "caption": "a black bird sitting on top of a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1952",
+        "path": "dataset/images/107.Common_Raven/cub_1952.jpg",
+        "caption": "a black bird standing in the middle of a field",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0124",
+        "path": "dataset/images/030.Fish_Crow/cub_0124.jpg",
+        "caption": "a black bird sitting on top of a tree branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0285",
+        "path": "dataset/images/009.Brewer_Blackbird/cub_0285.jpg",
+        "caption": "a black bird sitting on top of a rock",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0543",
+        "path": "dataset/images/030.Fish_Crow/cub_0543.jpg",
+        "caption": "a black bird sitting on top of a metal pole",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1090",
+        "path": "dataset/images/030.Fish_Crow/cub_1090.jpg",
+        "caption": "a black bird is eating a dead bird",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1416",
+        "path": "dataset/images/029.American_Crow/cub_1416.jpg",
+        "caption": "a black bird standing on the ground",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q06",
+    "category": "nama_burung",
+    "query": "pelikan putih",
+    "criteria": "Burung pelikan berwarna dominan putih",
+    "candidates": [
+      {
+        "id": "cub_0638",
+        "path": "dataset/images/034.Gray_crowned_Rosy_Finch/cub_0638.jpg",
+        "caption": "a bird sitting on a white vase",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0448",
+        "path": "dataset/images/101.White_Pelican/cub_0448.jpg",
+        "caption": "a white pekin spreads its wings",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0826",
+        "path": "dataset/images/101.White_Pelican/cub_0826.jpg",
+        "caption": "a white pekin swimming in the water",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0070",
+        "path": "dataset/images/101.White_Pelican/cub_0070.jpg",
+        "caption": "a white bird floating in the water",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1608",
+        "path": "dataset/images/101.White_Pelican/cub_1608.jpg",
+        "caption": "a white pekin swimming in the water",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1523",
+        "path": "dataset/images/101.White_Pelican/cub_1523.jpg",
+        "caption": "a pekin swimming in the water",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0452",
+        "path": "dataset/images/101.White_Pelican/cub_0452.jpg",
+        "caption": "a white pekin swimming in the water",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1659",
+        "path": "dataset/images/141.Artic_Tern/cub_1659.jpg",
+        "caption": "a white bird flying in the sky",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q07",
+    "category": "nama_burung",
+    "query": "burung kardinal merah",
+    "criteria": "Burung kardinal (merah/jantan atau betina berjambul khas)",
+    "candidates": [
+      {
+        "id": "cub_0073",
+        "path": "dataset/images/017.Cardinal/cub_0073.jpg",
+        "caption": "a cardinal bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0324",
+        "path": "dataset/images/139.Scarlet_Tanager/cub_0324.jpg",
+        "caption": "a red bird perched on a branch in a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0727",
+        "path": "dataset/images/017.Cardinal/cub_0727.jpg",
+        "caption": "a red bird sitting on the ground",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0249",
+        "path": "dataset/images/017.Cardinal/cub_0249.jpg",
+        "caption": "a cardinal bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1699",
+        "path": "dataset/images/140.Summer_Tanager/cub_1699.jpg",
+        "caption": "a red bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1738",
+        "path": "dataset/images/017.Cardinal/cub_1738.jpg",
+        "caption": "a red bird perched on a branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0186",
+        "path": "dataset/images/140.Summer_Tanager/cub_0186.jpg",
+        "caption": "a red bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1392",
+        "path": "dataset/images/140.Summer_Tanager/cub_1392.jpg",
+        "caption": "a red bird perched on a branch in a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0995",
+        "path": "dataset/images/017.Cardinal/cub_0995.jpg",
+        "caption": "a cardinal bird is eating from a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q08",
+    "category": "nama_burung",
+    "query": "burung raja udang",
+    "criteria": "Burung jenis kingfisher / raja udang",
+    "candidates": [
+      {
+        "id": "cub_0072",
+        "path": "dataset/images/168.Kentucky_Warbler/cub_0072.jpg",
+        "caption": "a bird is sitting on a bird bath",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0174",
+        "path": "dataset/images/035.Purple_Finch/cub_0174.jpg",
+        "caption": "a bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0697",
+        "path": "dataset/images/083.White_breasted_Kingfisher/cub_0697.jpg",
+        "caption": "a bird sitting on a rock in the garden",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1570",
+        "path": "dataset/images/080.Green_Kingfisher/cub_1570.jpg",
+        "caption": "a bird sitting on a branch in the woods",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1472",
+        "path": "dataset/images/083.White_breasted_Kingfisher/cub_1472.jpg",
+        "caption": "a bird is perched on a tree branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1852",
+        "path": "dataset/images/192.Downy_Woodpecker/cub_1852.jpg",
+        "caption": "a bird is sitting on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1063",
+        "path": "dataset/images/079.Belted_Kingfisher/cub_1063.jpg",
+        "caption": "a bird with a long beak sitting on a tree branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1216",
+        "path": "dataset/images/080.Green_Kingfisher/cub_1216.jpg",
+        "caption": "a bird sitting on a branch in the woods",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0111",
+        "path": "dataset/images/175.Pine_Warbler/cub_0111.jpg",
+        "caption": "a bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0954",
+        "path": "dataset/images/189.Red_bellied_Woodpecker/cub_0954.jpg",
+        "caption": "a bird is eating from a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q09",
+    "category": "atribut",
+    "query": "burung biru cerah",
+    "criteria": "Burung dengan bulu dominan biru cerah",
+    "candidates": [
+      {
+        "id": "cub_0925",
+        "path": "dataset/images/014.Indigo_Bunting/cub_0925.jpg",
+        "caption": "a blue bird sitting on top of a blue wire",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1067",
+        "path": "dataset/images/024.Red_faced_Cormorant/cub_1067.jpg",
+        "caption": "a bird with a bright orange beak sits on the ground",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0112",
+        "path": "dataset/images/005.Crested_Auklet/cub_0112.jpg",
+        "caption": "a bird with a bright orange beak",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0415",
+        "path": "dataset/images/014.Indigo_Bunting/cub_0415.jpg",
+        "caption": "a blue bird is sitting on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0609",
+        "path": "dataset/images/073.Blue_Jay/cub_0609.jpg",
+        "caption": "a blue bird perched on top of a wooden fence",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0041",
+        "path": "dataset/images/074.Florida_Jay/cub_0041.jpg",
+        "caption": "a blue bird is standing in the grass",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0676",
+        "path": "dataset/images/014.Indigo_Bunting/cub_0676.jpg",
+        "caption": "a blue bird perched on a branch in the woods",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1930",
+        "path": "dataset/images/014.Indigo_Bunting/cub_1930.jpg",
+        "caption": "a blue bird perched on a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0487",
+        "path": "dataset/images/134.Cape_Glossy_Starling/cub_0487.jpg",
+        "caption": "a bird standing on the ground in the dirt",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0416",
+        "path": "dataset/images/054.Blue_Grosbeak/cub_0416.jpg",
+        "caption": "a blue bird perched on top of a plant",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q10",
+    "category": "atribut",
+    "query": "burung kuning kecil",
+    "criteria": "Burung bertubuh kecil dengan bulu dominan kuning",
+    "candidates": [
+      {
+        "id": "cub_0983",
+        "path": "dataset/images/047.American_Goldfinch/cub_0983.jpg",
+        "caption": "a yellow bird perched on a branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0080",
+        "path": "dataset/images/161.Blue_winged_Warbler/cub_0080.jpg",
+        "caption": "a bird is perched on a tree branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1106",
+        "path": "dataset/images/162.Canada_Warbler/cub_1106.jpg",
+        "caption": "a yellow bird with black and yellow feathers",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1089",
+        "path": "dataset/images/175.Pine_Warbler/cub_1089.jpg",
+        "caption": "a small yellow bird perched on a bird feeder",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1947",
+        "path": "dataset/images/175.Pine_Warbler/cub_1947.jpg",
+        "caption": "a small yellow bird perched on a branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0263",
+        "path": "dataset/images/161.Blue_winged_Warbler/cub_0263.jpg",
+        "caption": "a small yellow bird perched on a branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0388",
+        "path": "dataset/images/179.Tennessee_Warbler/cub_0388.jpg",
+        "caption": "a small bird perched on a branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1212",
+        "path": "dataset/images/047.American_Goldfinch/cub_1212.jpg",
+        "caption": "a small bird perched on a branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1893",
+        "path": "dataset/images/177.Prothonotary_Warbler/cub_1893.jpg",
+        "caption": "a small bird with a yellow and black plumage",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0220",
+        "path": "dataset/images/180.Wilson_Warbler/cub_0220.jpg",
+        "caption": "a small yellow bird perched on a branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0624",
+        "path": "dataset/images/173.Orange_crowned_Warbler/cub_0624.jpg",
+        "caption": "a small bird perched on a branch of a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0216",
+        "path": "dataset/images/177.Prothonotary_Warbler/cub_0216.jpg",
+        "caption": "a small yellow bird perched on a tree stump",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1569",
+        "path": "dataset/images/161.Blue_winged_Warbler/cub_1569.jpg",
+        "caption": "a small yellow bird sitting on top of a tree",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0317",
+        "path": "dataset/images/182.Yellow_Warbler/cub_0317.jpg",
+        "caption": "a small yellow bird is standing in the water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q11",
+    "category": "atribut",
+    "query": "burung berparuh panjang",
+    "criteria": "Burung yang memiliki paruh panjang mencolok",
+    "candidates": [
+      {
+        "id": "cub_1757",
+        "path": "dataset/images/002.Laysan_Albatross/cub_1757.jpg",
+        "caption": "a bird with a long beak standing on a wooden post",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1942",
+        "path": "dataset/images/136.Barn_Swallow/cub_1942.jpg",
+        "caption": "a bird is perched on a metal object",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0388",
+        "path": "dataset/images/179.Tennessee_Warbler/cub_0388.jpg",
+        "caption": "a small bird perched on a branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0615",
+        "path": "dataset/images/178.Swainson_Warbler/cub_0615.jpg",
+        "caption": "a small bird perched on a branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0215",
+        "path": "dataset/images/023.Brandt_Cormorant/cub_0215.jpg",
+        "caption": "a bird with a long beak standing in the grass",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1168",
+        "path": "dataset/images/186.Cedar_Waxwing/cub_1168.jpg",
+        "caption": "a bird perched on top of a tree branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0152",
+        "path": "dataset/images/178.Swainson_Warbler/cub_0152.jpg",
+        "caption": "a bird is perched on a person ' s hand",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0469",
+        "path": "dataset/images/003.Sooty_Albatross/cub_0469.jpg",
+        "caption": "a bird with a long beak and a black head",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1575",
+        "path": "dataset/images/178.Swainson_Warbler/cub_1575.jpg",
+        "caption": "a bird is perched on a branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0792",
+        "path": "dataset/images/023.Brandt_Cormorant/cub_0792.jpg",
+        "caption": "a bird with a long beak and a long neck",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0037",
+        "path": "dataset/images/081.Pied_Kingfisher/cub_0037.jpg",
+        "caption": "a bird with a long beak on top of a roof",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q12",
+    "category": "atribut",
+    "query": "burung dengan kepala merah",
+    "criteria": "Burung dengan bagian kepala/mahkota berwarna merah",
+    "candidates": [
+      {
+        "id": "cub_0859",
+        "path": "dataset/images/139.Scarlet_Tanager/cub_0859.jpg",
+        "caption": "a red bird is standing on the ground",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0044",
+        "path": "dataset/images/017.Cardinal/cub_0044.jpg",
+        "caption": "a bird sitting on a branch with a red head",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0326",
+        "path": "dataset/images/192.Downy_Woodpecker/cub_0326.jpg",
+        "caption": "a bird with a red head and black and white feathers",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0212",
+        "path": "dataset/images/188.Pileated_Woodpecker/cub_0212.jpg",
+        "caption": "a bird with a red head sitting on a branch",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0951",
+        "path": "dataset/images/139.Scarlet_Tanager/cub_0951.jpg",
+        "caption": "a red bird perched on a branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0832",
+        "path": "dataset/images/057.Rose_breasted_Grosbeak/cub_0832.jpg",
+        "caption": "a bird with a red breast on its head",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1392",
+        "path": "dataset/images/140.Summer_Tanager/cub_1392.jpg",
+        "caption": "a red bird perched on a branch in a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0186",
+        "path": "dataset/images/140.Summer_Tanager/cub_0186.jpg",
+        "caption": "a red bird is perched on a bird feeder",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0324",
+        "path": "dataset/images/139.Scarlet_Tanager/cub_0324.jpg",
+        "caption": "a red bird perched on a branch in a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1738",
+        "path": "dataset/images/017.Cardinal/cub_1738.jpg",
+        "caption": "a red bird perched on a branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q13",
+    "category": "atribut",
+    "query": "burung hitam putih bergaris",
+    "criteria": "Burung berpola belang/garis/corak kontras hitam dan putih",
+    "candidates": [
+      {
+        "id": "cub_1732",
+        "path": "dataset/images/159.Black_and_white_Warbler/cub_1732.jpg",
+        "caption": "a black and white bird perched on a branch",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1363",
+        "path": "dataset/images/081.Pied_Kingfisher/cub_1363.jpg",
+        "caption": "a bird perched on a branch in the woods",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1622",
+        "path": "dataset/images/142.Black_Tern/cub_1622.jpg",
+        "caption": "a black bird sitting on top of a rock",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0955",
+        "path": "dataset/images/159.Black_and_white_Warbler/cub_0955.jpg",
+        "caption": "a black and white bird perched on a tree branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1583",
+        "path": "dataset/images/078.Gray_Kingbird/cub_1583.jpg",
+        "caption": "a bird is sitting on a wire",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0965",
+        "path": "dataset/images/160.Black_throated_Blue_Warbler/cub_0965.jpg",
+        "caption": "a bird sitting on a branch in the woods",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0651",
+        "path": "dataset/images/036.Northern_Flicker/cub_0651.jpg",
+        "caption": "a bird perched on top of a black and white bird",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0989",
+        "path": "dataset/images/159.Black_and_white_Warbler/cub_0989.jpg",
+        "caption": "a bird perched on a branch in the woods",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0526",
+        "path": "dataset/images/053.Western_Grebe/cub_0526.jpg",
+        "caption": "a black and white bird swimming in the water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_2000",
+        "path": "dataset/images/159.Black_and_white_Warbler/cub_2000.jpg",
+        "caption": "a small bird perched on a branch in the woods",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1900",
+        "path": "dataset/images/108.White_necked_Raven/cub_1900.jpg",
+        "caption": "a black and white bird with a blue beak",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0970",
+        "path": "dataset/images/159.Black_and_white_Warbler/cub_0970.jpg",
+        "caption": "a black and white bird perched on a branch",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q14",
+    "category": "atribut",
+    "query": "burung berjambul di kepala",
+    "criteria": "Burung yang tampak memiliki jambul jelas di atas kepala",
+    "candidates": [
+      {
+        "id": "cub_0292",
+        "path": "dataset/images/024.Red_faced_Cormorant/cub_0292.jpg",
+        "caption": "a bird sitting on top of a rock near the water",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1932",
+        "path": "dataset/images/022.Chuck_will_Widow/cub_1932.jpg",
+        "caption": "a small bird perched on a wooden post",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1946",
+        "path": "dataset/images/005.Crested_Auklet/cub_1946.jpg",
+        "caption": "two birds sitting on a rock",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0832",
+        "path": "dataset/images/057.Rose_breasted_Grosbeak/cub_0832.jpg",
+        "caption": "a bird with a red breast on its head",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1849",
+        "path": "dataset/images/001.Black_footed_Albatross/cub_1849.jpg",
+        "caption": "a bird floating in the water with its head above the water",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1044",
+        "path": "dataset/images/025.Pelagic_Cormorant/cub_1044.jpg",
+        "caption": "a bird swimming in the water with its head in the air",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1206",
+        "path": "dataset/images/079.Belted_Kingfisher/cub_1206.jpg",
+        "caption": "a bird with a fish in its mouth on a branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0469",
+        "path": "dataset/images/003.Sooty_Albatross/cub_0469.jpg",
+        "caption": "a bird with a long beak and a black head",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0044",
+        "path": "dataset/images/017.Cardinal/cub_0044.jpg",
+        "caption": "a bird sitting on a branch with a red head",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1063",
+        "path": "dataset/images/079.Belted_Kingfisher/cub_1063.jpg",
+        "caption": "a bird with a long beak sitting on a tree branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1666",
+        "path": "dataset/images/050.Eared_Grebe/cub_1666.jpg",
+        "caption": "a bird swimming in the water with its head in the air",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0212",
+        "path": "dataset/images/188.Pileated_Woodpecker/cub_0212.jpg",
+        "caption": "a bird with a red head sitting on a branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q15",
+    "category": "atribut",
+    "query": "burung berwarna hijau",
+    "criteria": "Burung dengan bulu dominan atau mencolok berwarna hijau",
+    "candidates": [
+      {
+        "id": "cub_0940",
+        "path": "dataset/images/075.Green_Jay/cub_0940.jpg",
+        "caption": "a green bird sitting on top of rocks",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1630",
+        "path": "dataset/images/162.Canada_Warbler/cub_1630.jpg",
+        "caption": "a bird sitting on a branch in a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0783",
+        "path": "dataset/images/136.Barn_Swallow/cub_0783.jpg",
+        "caption": "a bird sitting on top of a green roof",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1470",
+        "path": "dataset/images/070.Green_Violetear/cub_1470.jpg",
+        "caption": "a bird sitting on a branch with a green background",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1914",
+        "path": "dataset/images/018.Spotted_Catbird/cub_1914.jpg",
+        "caption": "a bird is sitting on a ledge next to a bird feeder",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1210",
+        "path": "dataset/images/070.Green_Violetear/cub_1210.jpg",
+        "caption": "a bird sitting on a branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1919",
+        "path": "dataset/images/018.Spotted_Catbird/cub_1919.jpg",
+        "caption": "a green bird sitting on a branch",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1394",
+        "path": "dataset/images/184.Louisiana_Waterthrush/cub_1394.jpg",
+        "caption": "a bird is standing on a green bowl",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1650",
+        "path": "dataset/images/019.Gray_Catbird/cub_1650.jpg",
+        "caption": "a bird is standing on a green table",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1145",
+        "path": "dataset/images/153.Philadelphia_Vireo/cub_1145.jpg",
+        "caption": "a small bird perched on a branch in the woods",
+        "retrieved_by": [
+          "clip"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q16",
+    "category": "atribut",
+    "query": "burung putih besar",
+    "criteria": "Burung berukuran besar berbulu dominan putih",
+    "candidates": [
+      {
+        "id": "cub_0456",
+        "path": "dataset/images/022.Chuck_will_Widow/cub_0456.jpg",
+        "caption": "a bird with a large beak and a small beak",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1098",
+        "path": "dataset/images/063.Ivory_Gull/cub_1098.jpg",
+        "caption": "a white bird sitting on top of a wooden post",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1794",
+        "path": "dataset/images/059.California_Gull/cub_1794.jpg",
+        "caption": "a seagul on the pier at the port of san",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1851",
+        "path": "dataset/images/063.Ivory_Gull/cub_1851.jpg",
+        "caption": "a white bird standing on a rocky beach",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1659",
+        "path": "dataset/images/141.Artic_Tern/cub_1659.jpg",
+        "caption": "a white bird flying in the sky",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0638",
+        "path": "dataset/images/034.Gray_crowned_Rosy_Finch/cub_0638.jpg",
+        "caption": "a bird sitting on a white vase",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0924",
+        "path": "dataset/images/063.Ivory_Gull/cub_0924.jpg",
+        "caption": "a bird standing on top of a pile of ice",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0745",
+        "path": "dataset/images/146.Forsters_Tern/cub_0745.jpg",
+        "caption": "a bird flying over the water with its wings spread",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0070",
+        "path": "dataset/images/101.White_Pelican/cub_0070.jpg",
+        "caption": "a white bird floating in the water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1661",
+        "path": "dataset/images/142.Black_Tern/cub_1661.jpg",
+        "caption": "a bird flying through the air with its wings spread",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0886",
+        "path": "dataset/images/066.Western_Gull/cub_0886.jpg",
+        "caption": "a bird sitting on top of a white fence",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1856",
+        "path": "dataset/images/064.Ring_billed_Gull/cub_1856.jpg",
+        "caption": "a seagul on the pier",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0192",
+        "path": "dataset/images/144.Common_Tern/cub_0192.jpg",
+        "caption": "a white bird flying over a body of water",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0651",
+        "path": "dataset/images/036.Northern_Flicker/cub_0651.jpg",
+        "caption": "a bird perched on top of a black and white bird",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q17",
+    "category": "kombinasi_suasana",
+    "query": "burung terbang di atas laut",
+    "criteria": "Burung yang sedang terbang di atas laut/air/ombak",
+    "candidates": [
+      {
+        "id": "cub_0101",
+        "path": "dataset/images/008.Rhinoceros_Auklet/cub_0101.jpg",
+        "caption": "a bird swimming in the ocean with its head above water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1766",
+        "path": "dataset/images/005.Crested_Auklet/cub_1766.jpg",
+        "caption": "a bird flying over the ocean with a fish in its mouth",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0357",
+        "path": "dataset/images/072.Pomarine_Jaeger/cub_0357.jpg",
+        "caption": "a bird flying over the ocean with its wings spread",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0198",
+        "path": "dataset/images/003.Sooty_Albatross/cub_0198.jpg",
+        "caption": "a bird flying over the ocean with a cloudy sky in the background",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0422",
+        "path": "dataset/images/045.Northern_Fulmar/cub_0422.jpg",
+        "caption": "a bird flying over the water with a cloudy sky in the background",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0307",
+        "path": "dataset/images/002.Laysan_Albatross/cub_0307.jpg",
+        "caption": "a bird flying over the ocean with its wings spread",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0464",
+        "path": "dataset/images/001.Black_footed_Albatross/cub_0464.jpg",
+        "caption": "a bird flying over the water near the shore",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1041",
+        "path": "dataset/images/001.Black_footed_Albatross/cub_1041.jpg",
+        "caption": "a bird flying over the ocean with its wings spread",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1833",
+        "path": "dataset/images/002.Laysan_Albatross/cub_1833.jpg",
+        "caption": "a bird flying over the ocean with its wings spread",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0146",
+        "path": "dataset/images/045.Northern_Fulmar/cub_0146.jpg",
+        "caption": "a bird flying over the ocean with its wings spread",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q18",
+    "category": "kombinasi_suasana",
+    "query": "burung bertengger di ranting pohon",
+    "criteria": "Burung yang sedang bertengger di ranting/dahan pohon",
+    "candidates": [
+      {
+        "id": "cub_0391",
+        "path": "dataset/images/031.Black_billed_Cuckoo/cub_0391.jpg",
+        "caption": "a bird sitting on top of a tree branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0824",
+        "path": "dataset/images/082.Ringed_Kingfisher/cub_0824.jpg",
+        "caption": "a bird perched on a branch of a tree",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0596",
+        "path": "dataset/images/078.Gray_Kingbird/cub_0596.jpg",
+        "caption": "a bird perched on top of a tree",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1175",
+        "path": "dataset/images/038.Great_Crested_Flycatcher/cub_1175.jpg",
+        "caption": "a small bird perched on a branch in the woods",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1754",
+        "path": "dataset/images/031.Black_billed_Cuckoo/cub_1754.jpg",
+        "caption": "a bird sitting on a branch in a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0763",
+        "path": "dataset/images/190.Red_cockaded_Woodpecker/cub_0763.jpg",
+        "caption": "a bird is perched on a tree",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1083",
+        "path": "dataset/images/028.Brown_Creeper/cub_1083.jpg",
+        "caption": "a bird is perched on a tree",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1696",
+        "path": "dataset/images/033.Yellow_billed_Cuckoo/cub_1696.jpg",
+        "caption": "a bird perched on a tree branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0080",
+        "path": "dataset/images/161.Blue_winged_Warbler/cub_0080.jpg",
+        "caption": "a bird is perched on a tree branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1472",
+        "path": "dataset/images/083.White_breasted_Kingfisher/cub_1472.jpg",
+        "caption": "a bird is perched on a tree branch",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0711",
+        "path": "dataset/images/185.Bohemian_Waxwing/cub_0711.jpg",
+        "caption": "a bird perched on top of a tree",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0270",
+        "path": "dataset/images/021.Eastern_Towhee/cub_0270.jpg",
+        "caption": "a bird perched on top of a tree",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q19",
+    "category": "kombinasi_suasana",
+    "query": "burung berenang di air",
+    "criteria": "Burung yang sedang berenang di permukaan air/danau/kolam/laut",
+    "candidates": [
+      {
+        "id": "cub_0308",
+        "path": "dataset/images/052.Pied_billed_Grebe/cub_0308.jpg",
+        "caption": "a bird is swimming in the water",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1504",
+        "path": "dataset/images/045.Northern_Fulmar/cub_1504.jpg",
+        "caption": "a bird is floating in the water",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0780",
+        "path": "dataset/images/050.Eared_Grebe/cub_0780.jpg",
+        "caption": "a bird swimming in the water with its head in the air",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1021",
+        "path": "dataset/images/058.Pigeon_Guillemot/cub_1021.jpg",
+        "caption": "a bird flying over the water with its wings spread",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0705",
+        "path": "dataset/images/086.Pacific_Loon/cub_0705.jpg",
+        "caption": "a bird swimming in the water with its head in the air",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0796",
+        "path": "dataset/images/025.Pelagic_Cormorant/cub_0796.jpg",
+        "caption": "a bird swimming in the water with its head above the water",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0903",
+        "path": "dataset/images/146.Forsters_Tern/cub_0903.jpg",
+        "caption": "a bird flying over the water with its wings spread",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0610",
+        "path": "dataset/images/050.Eared_Grebe/cub_0610.jpg",
+        "caption": "a bird swimming in the water with its head in the air",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1125",
+        "path": "dataset/images/051.Horned_Grebe/cub_1125.jpg",
+        "caption": "a bird is swimming in the water",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1666",
+        "path": "dataset/images/050.Eared_Grebe/cub_1666.jpg",
+        "caption": "a bird swimming in the water with its head in the air",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1044",
+        "path": "dataset/images/025.Pelagic_Cormorant/cub_1044.jpg",
+        "caption": "a bird swimming in the water with its head in the air",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q20",
+    "category": "kombinasi_suasana",
+    "query": "burung membawa ikan di paruhnya",
+    "criteria": "Burung yang sedang menggigit/membawa ikan di paruh",
+    "candidates": [
+      {
+        "id": "cub_0623",
+        "path": "dataset/images/083.White_breasted_Kingfisher/cub_0623.jpg",
+        "caption": "a bird with a fish in its mouth",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1128",
+        "path": "dataset/images/147.Least_Tern/cub_1128.jpg",
+        "caption": "a bird with a fish in its mouth",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1720",
+        "path": "dataset/images/003.Sooty_Albatross/cub_1720.jpg",
+        "caption": "a woman holding a bird in her hands",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0464",
+        "path": "dataset/images/001.Black_footed_Albatross/cub_0464.jpg",
+        "caption": "a bird flying over the water near the shore",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1839",
+        "path": "dataset/images/002.Laysan_Albatross/cub_1839.jpg",
+        "caption": "a bird is swimming in the water with its wings spread",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0898",
+        "path": "dataset/images/141.Artic_Tern/cub_0898.jpg",
+        "caption": "a bird with a fish in its mouth",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1206",
+        "path": "dataset/images/079.Belted_Kingfisher/cub_1206.jpg",
+        "caption": "a bird with a fish in its mouth on a branch",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1831",
+        "path": "dataset/images/089.Hooded_Merganser/cub_1831.jpg",
+        "caption": "a bird with a fish in its mouth",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1679",
+        "path": "dataset/images/024.Red_faced_Cormorant/cub_1679.jpg",
+        "caption": "a bird with a fish in its beak",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0949",
+        "path": "dataset/images/063.Ivory_Gull/cub_0949.jpg",
+        "caption": "a white bird standing on top of a frozen lake",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1562",
+        "path": "dataset/images/058.Pigeon_Guillemot/cub_1562.jpg",
+        "caption": "a bird is swimming in the water with a fish",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0618",
+        "path": "dataset/images/141.Artic_Tern/cub_0618.jpg",
+        "caption": "a bird with a fish in its mouth",
+        "retrieved_by": [
+          "bm25"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q21",
+    "category": "kombinasi_suasana",
+    "query": "burung bertengger di batu",
+    "criteria": "Burung yang sedang berdiri atau bertengger di atas batu/karang",
+    "candidates": [
+      {
+        "id": "cub_1951",
+        "path": "dataset/images/093.Clark_Nutcracker/cub_1951.jpg",
+        "caption": "a bird sitting on top of a rock",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0853",
+        "path": "dataset/images/184.Louisiana_Waterthrush/cub_0853.jpg",
+        "caption": "a bird perched on a rock",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0763",
+        "path": "dataset/images/190.Red_cockaded_Woodpecker/cub_0763.jpg",
+        "caption": "a bird is perched on a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0462",
+        "path": "dataset/images/024.Red_faced_Cormorant/cub_0462.jpg",
+        "caption": "a bird perched on a rock near the water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1587",
+        "path": "dataset/images/093.Clark_Nutcracker/cub_1587.jpg",
+        "caption": "a bird sitting on top of a rock",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0569",
+        "path": "dataset/images/007.Parakeet_Auklet/cub_0569.jpg",
+        "caption": "a bird sitting on top of a rock",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0845",
+        "path": "dataset/images/199.Winter_Wren/cub_0845.jpg",
+        "caption": "a small bird perched on a rock",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1469",
+        "path": "dataset/images/135.Bank_Swallow/cub_1469.jpg",
+        "caption": "a bird sitting on top of a rock",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0614",
+        "path": "dataset/images/025.Pelagic_Cormorant/cub_0614.jpg",
+        "caption": "a bird sitting on top of a rock",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1960",
+        "path": "dataset/images/182.Yellow_Warbler/cub_1960.jpg",
+        "caption": "a small bird perched on a rock",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1654",
+        "path": "dataset/images/198.Rock_Wren/cub_1654.jpg",
+        "caption": "a small bird perched on a rock",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1713",
+        "path": "dataset/images/191.Red_headed_Woodpecker/cub_1713.jpg",
+        "caption": "a bird sitting on top of a rock",
+        "retrieved_by": [
+          "clip"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q22",
+    "category": "kombinasi_suasana",
+    "query": "burung di antara bunga atau daun",
+    "criteria": "Burung di dekat bunga atau di tengah dedaunan",
+    "candidates": [
+      {
+        "id": "cub_0737",
+        "path": "dataset/images/165.Chestnut_sided_Warbler/cub_0737.jpg",
+        "caption": "a bird is perched on a branch with a green leaf",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1495",
+        "path": "dataset/images/163.Cape_May_Warbler/cub_1495.jpg",
+        "caption": "a bird is perched on a branch of a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1026",
+        "path": "dataset/images/178.Swainson_Warbler/cub_1026.jpg",
+        "caption": "a bird sitting on a branch with a leaf in its mouth",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1925",
+        "path": "dataset/images/012.Yellow_headed_Blackbird/cub_1925.jpg",
+        "caption": "a small bird perched on a flower",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1367",
+        "path": "dataset/images/103.Sayornis/cub_1367.jpg",
+        "caption": "a bird is perched on a flower",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0165",
+        "path": "dataset/images/049.Boat_tailed_Grackle/cub_0165.jpg",
+        "caption": "a bird is sitting on a leaf in the water",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1887",
+        "path": "dataset/images/179.Tennessee_Warbler/cub_1887.jpg",
+        "caption": "a bird is perched on a branch with a seed",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1931",
+        "path": "dataset/images/020.Yellow_breasted_Chat/cub_1931.jpg",
+        "caption": "a bird sitting on top of a tree branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1633",
+        "path": "dataset/images/176.Prairie_Warbler/cub_1633.jpg",
+        "caption": "a small bird perched on a leaf",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1293",
+        "path": "dataset/images/167.Hooded_Warbler/cub_1293.jpg",
+        "caption": "a yellow bird perched on a leaf",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0061",
+        "path": "dataset/images/067.Anna_Hummingbird/cub_0061.jpg",
+        "caption": "a hummingbird feeding on a red flower",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0579",
+        "path": "dataset/images/114.Black_throated_Sparrow/cub_0579.jpg",
+        "caption": "a bird perched on top of a rock surrounded by flowers",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0431",
+        "path": "dataset/images/098.Scott_Oriole/cub_0431.jpg",
+        "caption": "a bird is perched on a flower",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q23",
+    "category": "kombinasi_suasana",
+    "query": "burung menempel di batang pohon",
+    "criteria": "Burung yang menempel/memanjat pada batang kayu/pohon",
+    "candidates": [
+      {
+        "id": "cub_1083",
+        "path": "dataset/images/028.Brown_Creeper/cub_1083.jpg",
+        "caption": "a bird is perched on a tree",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0466",
+        "path": "dataset/images/028.Brown_Creeper/cub_0466.jpg",
+        "caption": "a small bird perched on a tree branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1779",
+        "path": "dataset/images/094.White_breasted_Nuthatch/cub_1779.jpg",
+        "caption": "a small bird sitting on top of a tree trunk",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0048",
+        "path": "dataset/images/190.Red_cockaded_Woodpecker/cub_0048.jpg",
+        "caption": "a bird is perched on a tree trunk",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1963",
+        "path": "dataset/images/133.White_throated_Sparrow/cub_1963.jpg",
+        "caption": "a bird is sitting on a tree trunk",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1480",
+        "path": "dataset/images/094.White_breasted_Nuthatch/cub_1480.jpg",
+        "caption": "a bird is perched on a tree trunk",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1467",
+        "path": "dataset/images/187.American_Three_toed_Woodpecker/cub_1467.jpg",
+        "caption": "a bird is perched on a tree",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1485",
+        "path": "dataset/images/022.Chuck_will_Widow/cub_1485.jpg",
+        "caption": "a bird sitting on a branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0763",
+        "path": "dataset/images/190.Red_cockaded_Woodpecker/cub_0763.jpg",
+        "caption": "a bird is perched on a tree",
+        "retrieved_by": [
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0295",
+        "path": "dataset/images/094.White_breasted_Nuthatch/cub_0295.jpg",
+        "caption": "a bird perched on a tree trunk",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_0052",
+        "path": "dataset/images/190.Red_cockaded_Woodpecker/cub_0052.jpg",
+        "caption": "a woodpeart climbing on a tree",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1352",
+        "path": "dataset/images/028.Brown_Creeper/cub_1352.jpg",
+        "caption": "a bird is perched on a tree branch",
+        "retrieved_by": [
+          "clip"
+        ]
+      }
+    ]
+  },
+  {
+    "qid": "q24",
+    "category": "kombinasi_suasana",
+    "query": "burung kecil di rerumputan",
+    "criteria": "Burung kecil yang berada di antara rumput/tanah berumput",
+    "candidates": [
+      {
+        "id": "cub_0451",
+        "path": "dataset/images/113.Baird_Sparrow/cub_0451.jpg",
+        "caption": "a small bird sitting on the grass",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0016",
+        "path": "dataset/images/132.White_crowned_Sparrow/cub_0016.jpg",
+        "caption": "a small bird standing in the grass",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1346",
+        "path": "dataset/images/183.Northern_Waterthrush/cub_1346.jpg",
+        "caption": "a small bird standing in the grass",
+        "retrieved_by": [
+          "bm25",
+          "clip",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1457",
+        "path": "dataset/images/184.Louisiana_Waterthrush/cub_1457.jpg",
+        "caption": "a small bird is standing in the grass",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1027",
+        "path": "dataset/images/116.Chipping_Sparrow/cub_1027.jpg",
+        "caption": "a group of birds sitting in the grass",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0221",
+        "path": "dataset/images/128.Seaside_Sparrow/cub_0221.jpg",
+        "caption": "a bird is sitting in the tall grass",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_1576",
+        "path": "dataset/images/049.Boat_tailed_Grackle/cub_1576.jpg",
+        "caption": "a bird standing in the grass near a body of water",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0885",
+        "path": "dataset/images/021.Eastern_Towhee/cub_0885.jpg",
+        "caption": "a small bird standing on the grass",
+        "retrieved_by": [
+          "bm25"
+        ]
+      },
+      {
+        "id": "cub_1333",
+        "path": "dataset/images/197.Marsh_Wren/cub_1333.jpg",
+        "caption": "a small bird perched on a plant in the grass",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_1381",
+        "path": "dataset/images/124.Le_Conte_Sparrow/cub_1381.jpg",
+        "caption": "a bird is sitting in the tall grass",
+        "retrieved_by": [
+          "clip"
+        ]
+      },
+      {
+        "id": "cub_0181",
+        "path": "dataset/images/027.Shiny_Cowbird/cub_0181.jpg",
+        "caption": "a small bird standing in the grass",
+        "retrieved_by": [
+          "hybrid"
+        ]
+      },
+      {
+        "id": "cub_0091",
+        "path": "dataset/images/076.Dark_eyed_Junco/cub_0091.jpg",
+        "caption": "a bird is sitting on the grass in the grass",
+        "retrieved_by": [
+          "bm25",
+          "hybrid"
+        ]
+      }
+    ]
+  }
+]

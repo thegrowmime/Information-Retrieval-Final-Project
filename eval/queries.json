@@ -1,0 +1,28 @@
+[
+  {"qid": "q01", "category": "nama_burung", "query": "burung pelatuk", "criteria": "Burung jenis woodpecker / pelatuk"},
+  {"qid": "q02", "category": "nama_burung", "query": "burung kolibri", "criteria": "Burung jenis hummingbird / kolibri berukuran kecil"},
+  {"qid": "q03", "category": "nama_burung", "query": "burung camar", "criteria": "Burung jenis gull / camar"},
+  {"qid": "q04", "category": "nama_burung", "query": "bebek", "criteria": "Burung air jenis duck / mallard / merganser / gadwall"},
+  {"qid": "q05", "category": "nama_burung", "query": "burung gagak hitam", "criteria": "Burung gagak (crow/raven) berwarna hitam"},
+  {"qid": "q06", "category": "nama_burung", "query": "pelikan putih", "criteria": "Burung pelikan berwarna dominan putih"},
+  {"qid": "q07", "category": "nama_burung", "query": "burung kardinal merah", "criteria": "Burung kardinal (merah/jantan atau betina berjambul khas)"},
+  {"qid": "q08", "category": "nama_burung", "query": "burung raja udang", "criteria": "Burung jenis kingfisher / raja udang"},
+
+  {"qid": "q09", "category": "atribut", "query": "burung biru cerah", "criteria": "Burung dengan bulu dominan biru cerah"},
+  {"qid": "q10", "category": "atribut", "query": "burung kuning kecil", "criteria": "Burung bertubuh kecil dengan bulu dominan kuning"},
+  {"qid": "q11", "category": "atribut", "query": "burung berparuh panjang", "criteria": "Burung yang memiliki paruh panjang mencolok"},
+  {"qid": "q12", "category": "atribut", "query": "burung dengan kepala merah", "criteria": "Burung dengan bagian kepala/mahkota berwarna merah"},
+  {"qid": "q13", "category": "atribut", "query": "burung hitam putih bergaris", "criteria": "Burung berpola belang/garis/corak kontras hitam dan putih"},
+  {"qid": "q14", "category": "atribut", "query": "burung berjambul di kepala", "criteria": "Burung yang tampak memiliki jambul jelas di atas kepala"},
+  {"qid": "q15", "category": "atribut", "query": "burung berwarna hijau", "criteria": "Burung dengan bulu dominan atau mencolok berwarna hijau"},
+  {"qid": "q16", "category": "atribut", "query": "burung putih besar", "criteria": "Burung berukuran besar berbulu dominan putih"},
+
+  {"qid": "q17", "category": "kombinasi_suasana", "query": "burung terbang di atas laut", "criteria": "Burung yang sedang terbang di atas laut/air/ombak"},
+  {"qid": "q18", "category": "kombinasi_suasana", "query": "burung bertengger di ranting pohon", "criteria": "Burung yang sedang bertengger di ranting/dahan pohon"},
+  {"qid": "q19", "category": "kombinasi_suasana", "query": "burung berenang di air", "criteria": "Burung yang sedang berenang di permukaan air/danau/kolam/laut"},
+  {"qid": "q20", "category": "kombinasi_suasana", "query": "burung membawa ikan di paruhnya", "criteria": "Burung yang sedang menggigit/membawa ikan di paruh"},
+  {"qid": "q21", "category": "kombinasi_suasana", "query": "burung bertengger di batu", "criteria": "Burung yang sedang berdiri atau bertengger di atas batu/karang"},
+  {"qid": "q22", "category": "kombinasi_suasana", "query": "burung di antara bunga atau daun", "criteria": "Burung di dekat bunga atau di tengah dedaunan"},
+  {"qid": "q23", "category": "kombinasi_suasana", "query": "burung menempel di batang pohon", "criteria": "Burung yang menempel/memanjat pada batang kayu/pohon"},
+  {"qid": "q24", "category": "kombinasi_suasana", "query": "burung kecil di rerumputan", "criteria": "Burung kecil yang berada di antara rumput/tanah berumput"}
+]
