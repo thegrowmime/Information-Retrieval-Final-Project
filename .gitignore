@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dataset/images/
+dataset/blip_captions_cache.json
+index/faiss.index
+index/embeddings.npy
+eval/sheets/
+pembagian_tim/
+.DS_Store
+Thumbs.db

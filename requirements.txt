@@ -1,0 +1,13 @@
+numpy
+pillow
+rank_bm25
+streamlit
+sentence-transformers
+faiss-cpu
+transformers
+huggingface-hub
+datasets
+pandas
+pyarrow
+requests
+scipy
